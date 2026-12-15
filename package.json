@@ -1,0 +1,24 @@
+{
+  "name": "success-kids-center",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Success Kids Center website and learning portal with Supabase PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node --check server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.16.0"
+  }
+}
